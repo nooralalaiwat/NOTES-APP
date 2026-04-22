@@ -1,0 +1,29 @@
+  <title>Document</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="auth-container">
+    <div class="auth-box">
+    <h1>Sign Up</h1>
+
+    <form class="auth-form" action="/auth/sign-up" method="post">
+
+        <label for="username">Username</label>
+        <input name="username" type="text" required>
+
+        <label for="password">Password</label>
+        <input name="password" type="password" required>
+
+        <label for="confirmPassword">Confirm Password</label>
+        <input name="confirmPassword" type="confirmPassword" required>
+
+        <button type="submit">Sign Up</button> 
+    </form>
+    <div class="auth-links">
+        <a href="/auth/sign-in">Already have an account? Sign In</a>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

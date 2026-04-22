@@ -1,0 +1,26 @@
+<div class="navbar">
+  <div class="navbar-inner">
+
+    <% if (user) { %>
+      <div class="nav-left">
+        <span class="nav-welcome">NOTES APP <%= user.username %></span>
+        <a href="/notes">ADD NOTES</a>
+        <a href="/notes">CREATE NOTES</a>
+        <a href="/notes">DELECTE NOTES</a>
+        <a href="/notes">UPDATE NOTES</a>
+      </div>
+
+      <div class="nav-right">
+        <a href="/auth/sign-out">Sign Out</a>
+      </div>
+
+    <% } else { %>
+      <!-- Guest user -->
+      <div class="nav-left">
+        <a href="/auth/sign-in">Sign In</a>
+        <a href="/auth/sign-up">Sign Up</a>
+      </div>
+    <% } %>
+
+  </div>
+</div>

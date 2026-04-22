@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOTE DETAILSt</title>
+    <link rel="stylesheet" href="/notes.css">
+</head>
+<body>
+    <%- include('../navbar') %>
+    <h1><%=note.title %></h1>
+    <div>
+<p> <%= note.contect %></p>
+    </div>
+
+    <br>
+     
+    <a href="notes">BACK</a>
+
+    <from action="notes/delete/<%=note._id%>" method="POST">
+        <button>DELETE</button>
+    </from>
+</body>
+</html>
